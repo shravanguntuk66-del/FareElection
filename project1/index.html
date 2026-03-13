@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Nagar Sevak Election Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Nagar Sevak Election Portal</h1>
+  <p>Municipal Ward Voting System</p>
+</header>
+
+<div class="main">
+
+  <!-- LEFT: Voting Section -->
+  <div class="left">
+    <div class="voter-section">
+      <h2>Enter Your Voter ID</h2>
+      <input type="text" id="voterId" placeholder="Example: VTR101">
+      <button onclick="checkVoter()">Go Ahead</button>
+    </div>
+
+    <div id="votingArea" class="hidden">
+      <h2>Select Your Candidate</h2>
+      <div class="candidate-grid">
+
+        <div class="candidate-box">
+          <input type="radio" name="candidate" id="c1" value="Rahul Patil">
+          <label for="c1">
+            <h3>Rahul Patil</h3>
+            <p>Jan Vikas Party</p>
+            <p class="focus">Focus: Road development & clean ward.</p>
+          </label>
+        </div>
+
+        <div class="candidate-box">
+          <input type="radio" name="candidate" id="c2" value="Sneha Deshmukh">
+          <label for="c2">
+            <h3>Sneha Deshmukh</h3>
+            <p>Lok Pragati Party</p>
+            <p class="focus">Focus: Women safety & healthcare.</p>
+          </label>
+        </div>
+
+        <div class="candidate-box">
+          <input type="radio" name="candidate" id="c3" value="Amit Jadhav">
+          <label for="c3">
+            <h3>Amit Jadhav</h3>
+            <p>Nagar Sudhar Party</p>
+            <p class="focus">Focus: Smart street lights & digital services.</p>
+          </label>
+        </div>
+
+        <div class="candidate-box">
+          <input type="radio" name="candidate" id="c4" value="Priya Kulkarni">
+          <label for="c4">
+            <h3>Priya Kulkarni</h3>
+            <p>Jan Seva Party</p>
+            <p class="focus">Focus: Water supply & park development.</p>
+          </label>
+        </div>
+
+      </div>
+      <button class="submit-btn" onclick="submitVote()">Submit Vote</button>
+    </div>
+
+    <p id="message"></p>
+  </div>
+
+  <!-- RIGHT: Admin Panel -->
+  <div class="right">
+    <button class="admin-toggle" onclick="toggleAdminPanel()">Admin Panel</button>
+    <div id="adminPanel" class="hidden">
+      <h4>Enter Admin ID</h4>
+      <input type="password" id="adminId" placeholder="Admin ID">
+      <button onclick="showResults()">Submit</button>
+      <div id="results" class="hidden">
+        <p>Rahul Patil: <span id="r1">0</span></p>
+        <p>Sneha Deshmukh: <span id="r2">0</span></p>
+        <p>Amit Jadhav: <span id="r3">0</span></p>
+        <p>Priya Kulkarni: <span id="r4">0</span></p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>Municipal Election Digital Portal | Demo Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

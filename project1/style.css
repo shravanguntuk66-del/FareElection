@@ -1,0 +1,175 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: #f1f4f8;
+}
+
+header {
+  background: #0d47a1;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 30px;
+}
+
+/* Left Section */
+.left {
+  flex: 3;
+  text-align: center;
+}
+
+.voter-section input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin: 8px 0;
+  width: 80%;
+  max-width: 250px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #1565c0;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #0d47a1;
+}
+
+/* Voting Section Hidden */
+.hidden {
+  display: none;
+}
+
+/* Candidate Grid */
+.candidate-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Candidate Box - fancy box, shadow, hover */
+.candidate-box {
+  background: white;
+  width: 260px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.candidate-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+  border-color: #1976d2;
+}
+
+/* Radio Button */
+.candidate-box input[type="radio"] {
+  margin-right: 8px;
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+/* Label inside box */
+.candidate-box label {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* Candidate text */
+.candidate-box h3 {
+  margin: 0;
+  color: #0d47a1;
+  font-size: 18px;
+}
+
+.candidate-box p:nth-child(2) {
+  color: #1565c0;
+  font-weight: bold;
+  margin: 6px 0;
+}
+
+.focus {
+  font-size: 14px;
+  color: #555;
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+/* Submit button */
+.submit-btn {
+  margin-top: 25px;
+  background: #2e7d32;
+  font-size: 16px;
+}
+
+.submit-btn:hover {
+  background: #1b5e20;
+}
+
+/* Message */
+#message {
+  margin-top: 25px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Right Admin Panel */
+.right {
+  flex: 0 1 200px;
+  text-align: center;
+}
+
+.admin-toggle {
+  background: #ff6f00;
+  font-size: 14px;
+}
+
+.admin-toggle:hover {
+  background: #e65100;
+}
+
+#adminPanel {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  margin-top: 15px;
+}
+
+#adminPanel input {
+  width: 80%;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+  background: #0d47a1;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
